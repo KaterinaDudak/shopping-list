@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS shopping list</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1 class="header__title">CSS Dinner Shopping List</h1>
+        <p class="header__text">Let’s go to the mall!</p>
+      </header>
+      <form action="#" class="form">
+        <fieldset class="fieldset">
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item1" id="item1" />
+            <label for="item1" class="checkbox-label">A lot of pickles <span>for more CSS manipulations</span></label>
+          </div>
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item2" id="item2" />
+            <label class="checkbox-label" for="item2">10 apples<span>for the next lessons about CSS</span></label>
+          </div>
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item3" id="item3" />
+            <label class="checkbox-label" for="item3">20 oranges<span>because they are awesome</span></label>
+          </div>
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item4" id="item4" />
+            <label class="checkbox-label" for="item4">13 plates<span>hm... they always dissapear</span></label>
+          </div>
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item5" id="item5" />
+            <label class="checkbox-label" for="item5">15 bentos</label>
+          </div>
+          <div class="fieldset__item">
+            <input type="checkbox" class="checkbox-input" name="item6" id="item6" />
+            <label class="checkbox-label" for="item6">1 bottle of Sake<span>for my friends</span></label>
+          </div>
+        </fieldset>
+        <button type="submit" class="button">Bon appetit :)</button>
+      </form>
+    </div>
+  </body>
+</html>

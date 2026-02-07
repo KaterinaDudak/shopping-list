@@ -1,0 +1,115 @@
+@import url(./_reset.css);
+@import url(./_vars.css);
+
+body{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-light);
+    background-color: #E5E5E5;
+}
+.container{
+    max-width: 793px;
+    margin: 70px auto;
+    border: 7px solid var(--color-light);
+}
+.header{
+    background-color: var(--color-gray-accent);
+    padding: 19px 0 12px 0;
+    color: var(--color-accent);
+    text-align: center;
+}
+.header__title{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.header__text{
+    font-size: 16px;
+}
+.form{
+    position: relative;
+    background-color: var(--bg-color);
+    padding: 20px 130px 0;
+}
+.fieldset{
+    width: 100%;
+}
+.fieldset__item{
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background-color: var(--color-gray-light);
+    border-top: 3px solid var(--color-gray-light);
+    border-bottom: 3px solid var(--color-gray-light);
+    transition: all .1s ease-in;
+}
+.fieldset__item:nth-child(odd){
+    background-color: var(--color-gray);
+}
+.fieldset__item:hover{
+    background-color: var(--color-gray);
+    border-top: 3px solid var(--color-light);
+    border-bottom: 3px solid var(--color-light);  
+}
+.checkbox-input{
+    position: relative;
+    width: 19px;
+    height: 19px;
+    margin-right: 16px;
+    accent-color: var(--color-light);
+}
+.checkbox-label{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 90%;
+}
+.checkbox-label > span{
+    font-size: 11px;
+    width: 50%;
+    display: block;
+    margin: 3px;
+}
+span::before{
+    content: "(";
+}
+span::after{
+    content: ")";
+}
+.checkbox-input:checked + label{
+    color: var(--color-gray-dark);
+    text-decoration: line-through;
+}
+.checkbox-input:checked + label > span{
+    color: var(--color-gray-dark);
+    text-decoration: line-through;    
+}
+.fieldset__item:has(.checkbox-input:active){
+    background-color: var(--color-accent);
+}
+.fieldset__item:hover::after{
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background: url(../images/favicon.png) no-repeat;
+    width: 40px;
+    height: 40px;
+}
+.button{
+    width: 100%;
+    margin: 45px 0;
+    background-color: var(--color-gray-accent);
+    color: var(--color-accent);
+    padding: 12px 0;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+    transition: all .1s ease-in;
+}
+.button:hover{
+    background-color: #626870;
+    color: var(--color-accent);
+    font-weight: 700;
+}
